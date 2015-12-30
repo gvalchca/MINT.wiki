@@ -1,5 +1,7 @@
 
-![MINT Logo](http://mint.cent.uw.edu.pl/obrazki/Mint-logo/Mint@xs.png) # **MINT: Motif Identifier for Nucleic acids Trajectory**
+![MINT Logo]http://mint.cent.uw.edu.pl/obrazki/Mint.png)
+
+# **MINT: Motif Identifier for Nucleic acids Trajectory**
 
 
 MINT is an automatic tool for analyzing three-dimensional structures of RNA and DNA molecules, their full-atom molecular dynamics trajectories or other conformation sets (e.g. X-ray or NMR-derived structures). 
