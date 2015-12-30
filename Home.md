@@ -12,4 +12,4 @@ This is a scientific project, the software was published, the publication: [MINT
 ***
 The project is powered by [Bimolecular Machines Laboratory](https://bionano.cent.uw.edu.pl).
 
-![MINT logo](http://mint.cent.uw.edu.pl/obrazki/Mint.png) ![Lab logo](http://mint.cent.uw.edu.pl/obrazki/logoMB.png)
+![MINT logo](http://mint.cent.uw.edu.pl/obrazki/logoBanner.png) 
