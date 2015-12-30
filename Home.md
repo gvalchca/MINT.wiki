@@ -9,7 +9,7 @@ Full documentation can be downloaded as pdf [here](http://mint.cent.uw.edu.pl/MI
 
 This is a scientific project, the software was published, the publication: [MINT: software to identify motifs and short-range interactions in trajectories of nucleic acids.](http://www.ncbi.nlm.nih.gov/pubmed/?term=Górska+MINT) is freely available.
 
-***
+--
 The project is powered by [Bimolecular Machines Laboratory](https://bionano.cent.uw.edu.pl).
 
 ![MINT logo](http://mint.cent.uw.edu.pl/obrazki/logoBanner.png) 
