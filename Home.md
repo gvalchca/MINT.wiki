@@ -1,5 +1,5 @@
 
-![MINT Logo]http://mint.cent.uw.edu.pl/obrazki/Mint.png)
+![MINT logo](http://mint.cent.uw.edu.pl/obrazki/Mint.png)
 
 # **MINT: Motif Identifier for Nucleic acids Trajectory**
 
